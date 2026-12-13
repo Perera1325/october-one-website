@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Il Duo",
+    "music": "Musica",
+    "videos": "Video",
+    "gallery": "Galleria",
+    "live": "Eventi",
+    "news": "Novità",
+    "pressKit": "Press Kit",
+    "contact": "Contatti",
+    "main": "Principale",
+    "mobile": "Menu per dispositivi mobili",
+    "open": "Apri il menu",
+    "close": "Chiudi il menu",
+    "skip": "Vai al contenuto",
+    "logoHome": "October One, pagina iniziale",
+    "language": "Lingua"
+  },
+  "meta": {
+    "home": {
+      "title": "October One | Due anime. Un solo suono. Nessun confine.",
+      "description": "Sito ufficiale di October One, il duo musicale indipendente di Anna e Paolo, che trasforma le emozioni in musica originale."
+    },
+    "about": {
+      "title": "La Nostra Storia",
+      "description": "Come Anna e Paolo sono diventati October One, il loro percorso musicale e come nascono le loro canzoni."
+    },
+    "music": {
+      "title": "Musica",
+      "description": "Singoli e uscite di October One, con i link per l'ascolto."
+    },
+    "videos": {
+      "title": "Video",
+      "description": "Videoclip, esibizioni e dietro le quinte di October One."
+    },
+    "gallery": {
+      "title": "Galleria",
+      "description": "Le fotografie di October One."
+    },
+    "live": {
+      "title": "Eventi",
+      "description": "Date dei concerti e booking di October One."
+    },
+    "news": {
+      "title": "Novità",
+      "description": "Uscite e annunci di October One."
+    },
+    "press": {
+      "title": "Press Kit",
+      "description": "Biografia, fotografie e contatti per stampa e media."
+    },
+    "contact": {
+      "title": "Contatti e booking",
+      "description": "Richieste di booking, collaborazioni e stampa per October One."
+    },
+    "voices": {
+      "title": "Le voci dietro la musica",
+      "description": "Condividi le tue impressioni sulla musica di October One e leggi quelle di chi ascolta."
+    }
+  },
+  "hero": {
+    "headline": "Due anime. Un solo suono. Nessun confine.",
+    "announced": "Annunciato:",
+    "support": "Due mondi diversi, una passione condivisa. Emozioni che diventano musica capace di superare i confini.",
+    "story": "Scopri la Nostra Storia",
+    "discover": "Scopri la Musica"
+  },
+  "upcoming": {
+    "status": "Un nuovo singolo, annunciato. I dettagli sull'uscita arriveranno presto.",
+    "out": "In uscita il {date}",
+    "follow": "Segui gli aggiornamenti",
+    "share": "Condividi",
+    "copied": "Link copiato",
+    "copy": "Copia questo link: {url}",
+    "shareTitle": "{title} di October One",
+    "cover": "Copertina di {title}"
+  },
+  "release": {
+    "latest": "Ultima uscita",
+    "meta": "{type}, pubblicato il {date}",
+    "Single": "Singolo",
+    "Album": "Album",
+    "EP": "EP",
+    "story": "La storia di questo brano sarà raccontata presto dal duo.",
+    "apple": "Apri in Apple Music",
+    "spotify": "Apri in Spotify",
+    "spotifyVia": "Spotify tramite Linktree",
+    "load": "Carica il player di Apple Music",
+    "privacy": "Apple riceve i tuoi dati solo dopo che premi questo pulsante.",
+    "player": "Player di Apple Music: {title}",
+    "coverSoon": "{title}, copertina in arrivo",
+    "opensApple": ", si apre Apple Music",
+    "loading": "Caricamento del player…"
+  },
+  "duo": {
+    "title": "La Nostra Storia",
+    "line": "Nata da un'intesa e dalla passione per la creazione: scrittura, voce e produzione che diventano musica originale.",
+    "meet": "Conosci gli Artisti",
+    "together": "Insieme"
+  },
+  "listen": {
+    "title": "Ascolta e segui",
+    "linktree": "(si apre il Linktree di October One)",
+    "listen": "Ascolta",
+    "watch": "Guarda",
+    "follow": "Segui",
+    "viaLinktree": "tramite Linktree"
+  },
+  "footer": {
+    "explore": "Esplora",
+    "listen": "Ascolta e segui",
+    "booking": "Booking e contatti",
+    "bookingLink": "Richiesta di booking",
+    "contactLink": "Contatti",
+    "pressLink": "Press kit",
+    "via": "{name} tramite Linktree",
+    "rights": "© {year} October One. Tutti i diritti riservati.",
+    "credit": "Design e sviluppo di {name}",
+    "nav": "Piè di pagina",
+    "newTab": "(si apre in una nuova scheda)",
+    "voices": "Voci"
+  },
+  "home": {
+    "video": "Video",
+    "videoEmpty": "Le nostre clip più recenti sono su YouTube e TikTok.",
+    "allVideos": "Tutti i video",
+    "photos": "Fotografie",
+    "allPhotos": "Apri la galleria",
+    "news": "Annunci",
+    "allNews": "Tutte le novità",
+    "booking": "Porta October One sul tuo palco.",
+    "bookingCta": "Richiesta di booking"
+  },
+  "about": {
+    "title": "La Nostra Storia",
+    "profiles": "Conosci gli Artisti",
+    "bioSoon": "La biografia di {name} arriverà presto.",
+    "hear": "Scopri la Nostra Musica",
+    "journey": "Il Nostro Percorso Musicale",
+    "create": "Come Creiamo",
+    "together": "Insieme",
+    "sound": "Il Nostro Suono",
+    "themes": "I temi che raccontano"
+  },
+  "music": {
+    "title": "Musica",
+    "intro": "Brani creati e prodotti da Paolo e Anna.",
+    "featured": "Uscita in evidenza",
+    "singles": "Singoli",
+    "albums": "Album ed EP",
+    "noSingles": "Ancora nessun singolo.",
+    "noAlbums": "Ancora nessun album o EP.",
+    "react": "Raccontaci cosa hai provato"
+  },
+  "videos": {
+    "title": "Video",
+    "intro": "Videoclip, esibizioni e dietro le quinte.",
+    "empty": "Qui non ci sono ancora video.",
+    "play": "Riproduci {title}",
+    "privacy": "Il video si carica solo dopo che premi play.",
+    "official": "Videoclip ufficiali",
+    "performance": "Esibizioni",
+    "backstage": "Dietro le quinte",
+    "clips": "Clip",
+    "youtube": "Guarda su YouTube",
+    "tiktok": "Guarda su TikTok",
+    "youtubeVia": "YouTube tramite Linktree",
+    "tiktokVia": "TikTok tramite Linktree"
+  },
+  "gallery": {
+    "title": "Galleria",
+    "filter": "Filtra le fotografie",
+    "all": "Tutte",
+    "artist": "Artisti",
+    "studio": "Studio",
+    "process": "Processo creativo",
+    "view": "Ingrandisci",
+    "dialog": "Fotografia",
+    "close": "Chiudi la fotografia",
+    "previous": "Fotografia precedente",
+    "next": "Fotografia successiva",
+    "count": "{current} di {total}",
+    "intro": "Sessioni in studio, prove e la nascita dei brani.",
+    "rehearsal": "Prove",
+    "films": "Brevi filmati"
+  },
+  "live": {
+    "title": "Eventi",
+    "upcoming": "Prossimi concerti",
+    "past": "Concerti passati",
+    "noUpcoming": "Non ci sono concerti annunciati.",
+    "noPast": "Le esibizioni passate saranno elencate qui.",
+    "details": "Dettagli",
+    "booking": "Richiedi il booking",
+    "tickets": "Biglietti",
+    "soldOut": "Tutto esaurito",
+    "cancelled": "Annullato",
+    "notify": "Ricevi le nuove date via email"
+  },
+  "news": {
+    "title": "Novità",
+    "empty": "Ancora nessun annuncio.",
+    "music": "Nuova musica",
+    "release": "Uscita",
+    "studio": "Studio",
+    "collaboration": "Collaborazione",
+    "artist": "Annuncio"
+  },
+  "press": {
+    "title": "Press Kit",
+    "official": "Biografia ufficiale",
+    "officialSoon": "La biografia approvata sarà pubblicata qui.",
+    "individual": "Biografie individuali",
+    "assets": "Foto e logo",
+    "assetsSoon": "I download saranno disponibili quando il duo li avrà approvati per la stampa.",
+    "photo": "Scarica la fotografia {number}",
+    "logo": "Scarica il logo (bianco)",
+    "contact": "Contatto stampa",
+    "contactPage": "Scrivi tramite la pagina contatti",
+    "music": "Musica",
+    "artistPage": "October One su Apple Music",
+    "sheet": "Scarica la scheda stampa",
+    "print": "Stampa o salva in PDF",
+    "pack": "Scarica il press kit (ZIP)"
+  },
+  "contact": {
+    "title": "Contatti",
+    "intro": "Per booking, collaborazioni, inviti a eventi e qualsiasi altra richiesta.",
+    "unavailable": "Il modulo non è ancora attivo, quindi non è possibile inviare messaggi da qui. Contattaci tramite Linktree.",
+    "linktree": "Apri Linktree",
+    "name": "Il tuo nome",
+    "email": "La tua email",
+    "type": "Tipo di richiesta",
+    "choose": "Scegli un'opzione",
+    "booking": "Booking",
+    "general": "Messaggio generico",
+    "collaboration": "Collaborazione",
+    "event": "Invito a un evento",
+    "message": "Messaggio",
+    "consent": "Acconsento all'uso di questi dati da parte di October One per rispondermi.",
+    "send": "Invia messaggio",
+    "sending": "Invio in corso…",
+    "sent": "Messaggio inviato. Grazie.",
+    "failed": "Il messaggio non è stato inviato. Riprova oppure contattaci tramite Linktree.",
+    "limited": "Troppi messaggi. Riprova tra qualche minuto.",
+    "fix": "Correggi i campi evidenziati.",
+    "website": "Lascia vuoto questo campo",
+    "errors": {
+      "required": "Questo campo è obbligatorio.",
+      "invalid": "Inserisci un indirizzo email valido.",
+      "short": "Scrivi almeno 20 caratteri.",
+      "long": "Il testo è troppo lungo."
+    }
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "back": "Torna alla pagina iniziale"
+  },
+  "intro": {
+    "label": "Introduzione",
+    "skip": "Salta l'introduzione"
+  },
+  "sound": {
+    "title": "Il Nostro Suono",
+    "cta": "Esplora la Nostra Musica"
+  },
+  "player": {
+    "title": "Ascolta da vicino",
+    "choose": "Scegli un brano",
+    "announced": "Annunciato. Non ancora pubblicato.",
+    "notYet": "I link per l'ascolto compariranno qui quando il brano sarà pubblicato.",
+    "play": "Riproduci {title}",
+    "pause": "Metti in pausa {title}",
+    "progress": "Posizione di riproduzione",
+    "error": "Impossibile riprodurre l'audio. Riprova o usa i link qui sotto."
+  },
+  "reviews": {
+    "title": "Le voci dietro la musica",
+    "intro": "Una canzone cambia quando qualcun altro la ascolta. Raccontaci cosa ti ha lasciato.",
+    "share": "Condividi le tue impressioni",
+    "wall": "Recensioni di chi ascolta",
+    "formTitle": "Le tue parole, la nostra musica",
+    "closed": "Le recensioni non sono ancora aperte. Puoi provare il modulo, ma nulla di ciò che scrivi verrà salvato.",
+    "song": "Brano",
+    "choose": "Scegli un brano",
+    "songs": {
+      "no-more-shadows": "No More Shadows",
+      "ironic-joke": "Ironic Joke",
+      "other": "Un altro brano o un live"
+    },
+    "rating": "Il tuo voto",
+    "stars": "{count, plural, one {# stella su 5} other {# stelle su 5}}",
+    "review": "La tua recensione",
+    "moment": "Il momento preferito",
+    "name": "Nome o soprannome",
+    "country": "Paese",
+    "optional": "facoltativo",
+    "website": "Lascia vuoto questo campo",
+    "consent": "Acconsento alla pubblicazione della mia recensione, con il nome e il paese che ho indicato.",
+    "privacy": "Conserviamo solo ciò che scrivi qui e lo pubblichiamo dopo un controllo. Non inserire dati personali sensibili. Per far rimuovere una recensione,",
+    "privacyContact": "contattaci.",
+    "send": "Invia la recensione",
+    "sending": "Invio in corso…",
+    "status": {
+      "sent": "Grazie. La tua recensione comparirà dopo l'approvazione.",
+      "failed": "La recensione non è stata inviata. Riprova.",
+      "limited": "Troppe recensioni in poco tempo. Riprova più tardi.",
+      "unavailable": "Le recensioni non sono ancora aperte: non è stato salvato nulla.",
+      "invalid": "Correggi i campi evidenziati."
+    },
+    "errors": {
+      "required": "Questo campo è obbligatorio.",
+      "short": "Scrivi almeno 10 caratteri.",
+      "long": "Il testo è troppo lungo.",
+      "links": "I link non sono consentiti."
+    },
+    "anonymous": "Chi ascolta",
+    "moderated": "Le recensioni sono controllate prima della pubblicazione. L'identità di chi scrive non è verificata.",
+    "empty": "Ancora nessuna recensione. La tua potrebbe essere la prima.",
+    "demo": "Qui compariranno le parole di chi ascolta.",
+    "demoLabel": "Segnaposto dimostrativo. Non è una recensione vera.",
+    "filter": "Filtra per brano",
+    "all": "Tutti i brani",
+    "fanMap": "Aggiungi il tuo paese alla mappa dei fan"
+  },
+  "song": {
+    "description": "{title} di October One: la storia, i link per l'ascolto e altro.",
+    "open": "Scopri la storia di {title}",
+    "about": "Il brano",
+    "inspiration": "L'ispirazione",
+    "inspirationSoon": "Anna e Paolo la racconteranno qui.",
+    "lyrics": "Testo",
+    "related": "Altri brani di October One",
+    "react": "Raccontaci cosa hai provato",
+    "all": "Tutta la musica",
+    "synced": "Le righe seguono l'audio durante l'ascolto."
+  },
+  "countdown": {
+    "days": "giorni",
+    "hours": "ore",
+    "minutes": "minuti",
+    "seconds": "secondi",
+    "listen": "Ascolta {title}",
+    "sr": "{title} esce il {when} ({zone})."
+  },
+  "fans": {
+    "title": "Da dove ci ascolti",
+    "intro": "Metti il tuo paese sulla mappa. Solo il paese, mai un luogo preciso.",
+    "mapLabel": "{count, plural, =0 {Mappa del mondo. Ancora nessun paese.} one {Mappa del mondo con # paese segnato.} other {Mappa del mondo con # paesi segnati.}}",
+    "few": "meno di {max}",
+    "empty": "Ancora nessun paese. Il tuo potrebbe essere il primo.",
+    "emptyClosed": "La mappa si riempie solo con i paesi scelti da visitatori veri.",
+    "honest": "Sono scelte fatte su questo sito. Non sono statistiche di ascolto.",
+    "formTitle": "Aggiungi il tuo paese",
+    "country": "Paese",
+    "choose": "Scegli il tuo paese",
+    "consent": "Acconsento a che October One conteggi il mio paese su questa mappa.",
+    "add": "Aggiungi alla mappa",
+    "closed": "La mappa non è ancora aperta. La tua scelta non verrà salvata.",
+    "privacy": "Conserviamo solo il paese e la data. Nessun nome, indirizzo IP o posizione. Il tuo browser ricorda che hai partecipato. Poiché il dato è anonimo, non può essere ricondotto a te né rimosso singolarmente. Domande:",
+    "privacyContact": "contattaci.",
+    "status": {
+      "sent": "Grazie. La mappa si aggiorna entro pochi minuti.",
+      "already": "Hai già aggiunto il tuo paese da questo browser.",
+      "invalid": "Scegli un paese e spunta la casella.",
+      "unavailable": "La mappa non è ancora aperta: non è stato salvato nulla.",
+      "limited": "Troppi tentativi. Riprova più tardi.",
+      "failed": "Qualcosa non ha funzionato. Riprova."
+    }
+  },
+  "newsletter": {
+    "title": "La newsletter",
+    "intro": "Nuova musica e annunci di Anna e Paolo, via email.",
+    "email": "La tua email",
+    "language": "Lingua",
+    "consent": "Voglio ricevere le novità di October One via email. Posso annullare l'iscrizione in qualsiasi momento.",
+    "subscribe": "Iscriviti",
+    "closed": "Le iscrizioni non sono ancora aperte. Nulla di ciò che scrivi verrà salvato.",
+    "privacy": "Conserviamo email, lingua e data del consenso solo per inviare la newsletter. Per domande sui tuoi dati,",
+    "privacyContact": "contattaci.",
+    "status": {
+      "sent": "Controlla la tua casella e conferma l'indirizzo.",
+      "invalid": "Inserisci un indirizzo email valido e spunta la casella.",
+      "unavailable": "Le iscrizioni non sono ancora aperte: non è stato salvato nulla.",
+      "limited": "Troppi tentativi. Riprova più tardi.",
+      "failed": "Qualcosa non ha funzionato. Riprova."
+    },
+    "extras": "Gli iscritti hanno anche una pagina privata con contenuti extra."
+  },
+  "journal": {
+    "title": "Diario",
+    "back": "Torna alle novità"
+  }
+}

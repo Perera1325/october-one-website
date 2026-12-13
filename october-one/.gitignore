@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+.DS_Store
+# Secrets: only the example file is shared
+.env*
+!.env.example

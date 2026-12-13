@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "The Duo",
+    "music": "Music",
+    "videos": "Videos",
+    "gallery": "Gallery",
+    "live": "Live",
+    "news": "News",
+    "pressKit": "Press Kit",
+    "contact": "Contact",
+    "main": "Main",
+    "mobile": "Mobile",
+    "open": "Open menu",
+    "close": "Close menu",
+    "skip": "Skip to content",
+    "logoHome": "October One, home",
+    "language": "Language"
+  },
+  "meta": {
+    "home": {
+      "title": "October One | Two souls. One sound. No boundaries.",
+      "description": "Official website of October One, the independent music duo of Anna and Paolo, turning emotions into original music."
+    },
+    "about": {
+      "title": "Our Story",
+      "description": "How Anna and Paolo became October One, their musical journey and how they create their songs."
+    },
+    "music": {
+      "title": "Music",
+      "description": "Singles and releases by October One, with listening links."
+    },
+    "videos": {
+      "title": "Videos",
+      "description": "Music videos, performances and behind the scenes from October One."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Photographs of October One."
+    },
+    "live": {
+      "title": "Live and events",
+      "description": "October One concert dates and booking."
+    },
+    "news": {
+      "title": "News",
+      "description": "Releases and announcements from October One."
+    },
+    "press": {
+      "title": "Press Kit",
+      "description": "Biography, photographs and contacts for press and media."
+    },
+    "contact": {
+      "title": "Contact and booking",
+      "description": "Booking, collaboration and press inquiries for October One."
+    },
+    "voices": {
+      "title": "Voices Behind the Music",
+      "description": "Share your reaction to October One's music and read what listeners say."
+    }
+  },
+  "hero": {
+    "headline": "Two souls. One sound. No boundaries.",
+    "announced": "Announced:",
+    "support": "Two different worlds, one shared passion. Turning emotions into music that connects beyond borders.",
+    "story": "Discover Our Story",
+    "discover": "Discover the Music"
+  },
+  "upcoming": {
+    "status": "A new single, announced. Release details to follow.",
+    "out": "Out {date}",
+    "follow": "Follow for updates",
+    "share": "Share",
+    "copied": "Link copied",
+    "copy": "Copy this link: {url}",
+    "shareTitle": "{title} by October One",
+    "cover": "{title} cover artwork"
+  },
+  "release": {
+    "latest": "Latest release",
+    "meta": "{type}, released {date}",
+    "Single": "Single",
+    "Album": "Album",
+    "EP": "EP",
+    "story": "The story behind this song will be added by the duo.",
+    "apple": "Open in Apple Music",
+    "spotify": "Open in Spotify",
+    "spotifyVia": "Spotify via Linktree",
+    "load": "Load the Apple Music player",
+    "privacy": "Apple receives your data only after you press this.",
+    "player": "Apple Music player: {title}",
+    "coverSoon": "{title}, cover artwork to come",
+    "opensApple": ", opens Apple Music",
+    "loading": "Loading player…"
+  },
+  "duo": {
+    "title": "Our Story",
+    "line": "Born from a shared connection and a passion for creating: songwriting, vocals and production, turned into original music.",
+    "meet": "Meet the Artists",
+    "together": "Together"
+  },
+  "listen": {
+    "title": "Listen and follow",
+    "linktree": "(opens the October One Linktree)",
+    "listen": "Listen",
+    "watch": "Watch",
+    "follow": "Follow",
+    "viaLinktree": "via Linktree"
+  },
+  "footer": {
+    "explore": "Explore",
+    "listen": "Listen and follow",
+    "booking": "Booking and contact",
+    "bookingLink": "Booking inquiry",
+    "contactLink": "Contact",
+    "pressLink": "Press kit",
+    "via": "{name} via Linktree",
+    "rights": "© {year} October One. All rights reserved.",
+    "credit": "Designed & Developed by {name}",
+    "nav": "Footer",
+    "newTab": "(opens in a new tab)",
+    "voices": "Voices"
+  },
+  "home": {
+    "video": "Video",
+    "videoEmpty": "Find our latest clips on YouTube and TikTok.",
+    "allVideos": "All videos",
+    "photos": "Photographs",
+    "allPhotos": "Open the gallery",
+    "news": "Announcements",
+    "allNews": "All news",
+    "booking": "Invite October One to your stage.",
+    "bookingCta": "Booking inquiry"
+  },
+  "about": {
+    "title": "Our Story",
+    "profiles": "Meet the Artists",
+    "bioSoon": "{name}'s biography is coming soon.",
+    "hear": "Discover Our Music",
+    "journey": "Our Musical Journey",
+    "create": "How We Create",
+    "together": "Together",
+    "sound": "Our Sound",
+    "themes": "What they write about"
+  },
+  "music": {
+    "title": "Music",
+    "intro": "Songs created and produced by Paolo and Anna.",
+    "featured": "Featured release",
+    "singles": "Singles",
+    "albums": "Albums and EPs",
+    "noSingles": "No singles yet.",
+    "noAlbums": "No albums or EPs yet.",
+    "react": "Tell us what you felt"
+  },
+  "videos": {
+    "title": "Videos",
+    "intro": "Music videos, performances and behind the scenes.",
+    "empty": "No videos have been added here yet.",
+    "play": "Play {title}",
+    "privacy": "The video loads only after you press play.",
+    "official": "Official music videos",
+    "performance": "Performances",
+    "backstage": "Behind the scenes",
+    "clips": "Clips",
+    "youtube": "Watch on YouTube",
+    "tiktok": "Watch on TikTok",
+    "youtubeVia": "YouTube via Linktree",
+    "tiktokVia": "TikTok via Linktree"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "filter": "Filter photographs",
+    "all": "All",
+    "artist": "Artists",
+    "studio": "Studio",
+    "process": "Creative process",
+    "view": "View larger",
+    "dialog": "Photograph",
+    "close": "Close photograph",
+    "previous": "Previous photograph",
+    "next": "Next photograph",
+    "count": "{current} of {total}",
+    "intro": "Studio sessions, rehearsals and the making of the music.",
+    "rehearsal": "Rehearsals",
+    "films": "Short films"
+  },
+  "live": {
+    "title": "Live",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "noUpcoming": "No concerts have been announced.",
+    "noPast": "Past performances will be listed here.",
+    "details": "Details",
+    "booking": "Ask about booking",
+    "tickets": "Tickets",
+    "soldOut": "Sold out",
+    "cancelled": "Cancelled",
+    "notify": "Get new dates by email"
+  },
+  "news": {
+    "title": "News",
+    "empty": "No announcements yet.",
+    "music": "New music",
+    "release": "Release",
+    "studio": "Studio",
+    "collaboration": "Collaboration",
+    "artist": "Announcement"
+  },
+  "press": {
+    "title": "Press Kit",
+    "official": "Official biography",
+    "officialSoon": "The approved biography will be published here.",
+    "individual": "Individual biographies",
+    "assets": "Photos and logo",
+    "assetsSoon": "Downloads will appear here once the duo approves them for press use.",
+    "photo": "Download photograph {number}",
+    "logo": "Download logo (white)",
+    "contact": "Press contact",
+    "contactPage": "Send a message through the contact page",
+    "music": "Music",
+    "artistPage": "October One on Apple Music",
+    "sheet": "Download press sheet",
+    "print": "Print or save as PDF",
+    "pack": "Download press kit (ZIP)"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "For booking, collaborations, event invitations and everything else.",
+    "unavailable": "This form is not connected yet, so messages cannot be sent from here. Please reach us through Linktree.",
+    "linktree": "Open Linktree",
+    "name": "Your name",
+    "email": "Your email",
+    "type": "Type of request",
+    "choose": "Choose one",
+    "booking": "Booking",
+    "general": "General message",
+    "collaboration": "Collaboration",
+    "event": "Event invitation",
+    "message": "Message",
+    "consent": "I agree that October One may use these details to reply to me.",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Message sent. Thank you.",
+    "failed": "Your message was not sent. Try again, or reach us through Linktree.",
+    "limited": "Too many messages. Please try again in a few minutes.",
+    "fix": "Please correct the highlighted fields.",
+    "website": "Leave this field empty",
+    "errors": {
+      "required": "This field is required.",
+      "invalid": "Enter a valid email address.",
+      "short": "Write at least 20 characters.",
+      "long": "This text is too long."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to the homepage"
+  },
+  "intro": {
+    "label": "Introduction",
+    "skip": "Skip intro"
+  },
+  "sound": {
+    "title": "Our Sound",
+    "cta": "Explore Our Music"
+  },
+  "player": {
+    "title": "Listen closely",
+    "choose": "Choose a song",
+    "announced": "Announced. Not released yet.",
+    "notYet": "Listening links will appear here when the song is released.",
+    "play": "Play {title}",
+    "pause": "Pause {title}",
+    "progress": "Playback position",
+    "error": "This audio could not be played. Try again, or use the links below."
+  },
+  "reviews": {
+    "title": "Voices Behind the Music",
+    "intro": "A song changes once someone else hears it. Tell us what it did to you.",
+    "share": "Share your reaction",
+    "wall": "Listener reviews",
+    "formTitle": "Your words, our music",
+    "closed": "Reviews are not open yet. You can try the form, but nothing you type will be saved.",
+    "song": "Song",
+    "choose": "Choose a song",
+    "songs": {
+      "no-more-shadows": "No More Shadows",
+      "ironic-joke": "Ironic Joke",
+      "other": "Another song or a live set"
+    },
+    "rating": "Your rating",
+    "stars": "{count, plural, one {# star out of 5} other {# stars out of 5}}",
+    "review": "Your review",
+    "moment": "Favourite moment",
+    "name": "Name or nickname",
+    "country": "Country",
+    "optional": "optional",
+    "website": "Leave this field empty",
+    "consent": "I agree that October One may publish my review, with the name and country I entered.",
+    "privacy": "We store only what you type here, and publish it after review. Please leave out private details. To have a review removed,",
+    "privacyContact": "contact us.",
+    "send": "Send review",
+    "sending": "Sending…",
+    "status": {
+      "sent": "Thank you. Your review will appear once it has been approved.",
+      "failed": "Your review was not sent. Please try again.",
+      "limited": "Too many reviews in a short time. Please try again later.",
+      "unavailable": "Reviews are not open yet, so nothing was saved.",
+      "invalid": "Please correct the highlighted fields."
+    },
+    "errors": {
+      "required": "This field is required.",
+      "short": "Write at least 10 characters.",
+      "long": "This text is too long.",
+      "links": "Links are not allowed."
+    },
+    "anonymous": "A listener",
+    "moderated": "Reviews are checked before they are published. Listeners are not verified.",
+    "empty": "No reviews yet. Yours could be the first.",
+    "demo": "A listener's words will appear here.",
+    "demoLabel": "Demo placeholder. Not a real review.",
+    "filter": "Filter by song",
+    "all": "All songs",
+    "fanMap": "Add your country to the fan map"
+  },
+  "song": {
+    "description": "{title} by October One: the story, listening links and more.",
+    "open": "Read the story of {title}",
+    "about": "The song",
+    "inspiration": "Inspiration",
+    "inspirationSoon": "Anna and Paolo will share this here.",
+    "lyrics": "Lyrics",
+    "related": "More from October One",
+    "react": "Tell us what you felt",
+    "all": "All music",
+    "synced": "The lines follow the audio as it plays."
+  },
+  "countdown": {
+    "days": "days",
+    "hours": "hours",
+    "minutes": "minutes",
+    "seconds": "seconds",
+    "listen": "Listen to {title}",
+    "sr": "{title} is released on {when} ({zone})."
+  },
+  "fans": {
+    "title": "Where you listen from",
+    "intro": "Put your country on the map. Only countries, never places.",
+    "mapLabel": "{count, plural, =0 {World map. No countries yet.} one {World map with # country marked.} other {World map with # countries marked.}}",
+    "few": "fewer than {max}",
+    "empty": "No countries yet. Yours could be the first.",
+    "emptyClosed": "The map fills only with countries that real visitors choose.",
+    "honest": "These are choices made on this website. They are not streaming or listener statistics.",
+    "formTitle": "Add your country",
+    "country": "Country",
+    "choose": "Choose your country",
+    "consent": "I agree that October One may count my country on this map.",
+    "add": "Add to the map",
+    "closed": "The map is not open yet. Nothing you choose will be saved.",
+    "privacy": "We store only the country and the date. No name, no IP address, no location. Your browser remembers that you took part. Because the entry is anonymous, it cannot be traced back or removed individually. Questions:",
+    "privacyContact": "contact us.",
+    "status": {
+      "sent": "Thank you. The map updates within a few minutes.",
+      "already": "You have already added your country from this browser.",
+      "invalid": "Choose a country and tick the box.",
+      "unavailable": "The map is not open yet, so nothing was saved.",
+      "limited": "Too many attempts. Please try again later.",
+      "failed": "That did not work. Please try again."
+    }
+  },
+  "newsletter": {
+    "title": "The newsletter",
+    "intro": "New music and announcements from Anna and Paolo, by email.",
+    "email": "Your email",
+    "language": "Language",
+    "consent": "I want to receive October One news by email. I can unsubscribe at any time.",
+    "subscribe": "Subscribe",
+    "closed": "Signup is not open yet. Nothing you type will be saved.",
+    "privacy": "We keep your email, language and the date you agreed, only to send this newsletter. To ask about your data,",
+    "privacyContact": "contact us.",
+    "status": {
+      "sent": "Check your inbox and confirm your address.",
+      "invalid": "Enter a valid email address and tick the box.",
+      "unavailable": "Signup is not open yet, so nothing was saved.",
+      "limited": "Too many attempts. Please try again later.",
+      "failed": "That did not work. Please try again."
+    },
+    "extras": "Subscribers also get a private page with extras."
+  },
+  "journal": {
+    "title": "Journal",
+    "back": "Back to news"
+  }
+}

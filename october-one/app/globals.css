@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/motion.css";
+
+@layer base {
+  html { scroll-behavior: smooth; background: #000; scroll-padding-top: 6rem; }
+  body { background: #000; color: #fff; font-family: var(--font-sans); line-height: 1.65; }
+  ::selection { background: var(--color-violet); color: #000; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--color-violet); outline-offset: 4px; }
+}
+
+@layer components {
+  .wrap { width: min(100% - 3rem, var(--container-page)); margin-inline: auto; }
+  .title { font-family: var(--font-serif); font-weight: 300; font-style: italic; line-height: .98; letter-spacing: -.012em; }
+  .heading { font-family: var(--font-serif); font-weight: 300; line-height: 1.08; letter-spacing: -.008em; }
+  .btn { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; gap: .6rem; border: 1px solid var(--color-line-strong); padding: 0 1.5rem; transition: background-color var(--duration-quick), color var(--duration-quick), border-color var(--duration-quick); }
+  .btn:hover { border-color: var(--color-violet); color: var(--color-violet); }
+  .btn-solid { background: #fff; color: #000; border-color: #fff; }
+  .btn-solid:hover { background: var(--color-violet); color: #000; }
+  .text-link { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--color-violet) 60%, transparent); text-underline-offset: 5px; transition: color var(--duration-quick); }
+  .text-link:hover { color: var(--color-violet); }
+
+  /* Navigation: the logo's two lines open around a link. */
+  .navlink { position: relative; padding-block: .55rem; color: var(--color-mute); transition: color var(--duration-quick); }
+  .navlink::before, .navlink::after { content: ""; position: absolute; left: 50%; translate: -50% 0; height: 1px; width: 0; background: var(--color-violet); transition: width .3s cubic-bezier(.7,0,.2,1); }
+  .navlink::before { top: 0; }
+  .navlink::after { bottom: 0; }
+  .navlink:hover, .navlink[aria-current="page"] { color: #fff; }
+  .navlink:hover::before, .navlink:hover::after, .navlink[aria-current="page"]::before, .navlink[aria-current="page"]::after { width: 1.5rem; }
+
+  /* The intro: two lines part and reveal the photograph. */
+  .aperture { animation: open var(--duration-reveal) var(--ease-reveal) .35s both; }
+  .rule { position: absolute; left: 50%; height: 1px; width: var(--spacing-mark); translate: -50% 0; background: #fff; pointer-events: none; }
+  .rule-top { top: -1rem; animation: top var(--duration-reveal) var(--ease-reveal) .35s both; }
+  .rule-bottom { bottom: -1rem; animation: bottom var(--duration-reveal) var(--ease-reveal) .35s both; }
+
+  .mark { display: block; height: 1px; width: var(--spacing-mark); background: var(--color-paper); }
+  .foot-link { display: inline-block; padding-block: .35rem; color: var(--color-mute); transition: color var(--duration-quick); }
+  .foot-link:hover, .foot-link[aria-current="page"] { color: var(--color-violet); }
+
+  .page-in { animation: fade .4s ease-out backwards; }
+
+  /* Hero: headline lines rise, the photograph settles, a violet light sits behind. */
+  .line-mask { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+  .line-rise { display: block; animation: rise .9s var(--ease-reveal) calc(.5s + var(--i) * .18s) both; }
+  .settle { animation: settle 2.6s var(--ease-reveal) .35s both; }
+  .glow { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(34rem circle at var(--x, 72%) var(--y, 40%), #a98bff2e, transparent 70%); }
+
+  .social { transition: border-color var(--duration-quick), background-color var(--duration-quick); }
+  .social:hover { border-color: var(--color-violet); background: var(--color-violet-deep); }
+
+  /* First visit only: the two lines open around the wordmark, then lift away. */
+  .intro { display: none; }
+  [data-intro] body { overflow: hidden; }
+  [data-intro] .intro { display: grid; position: fixed; inset: 0; z-index: 60; place-items: center; background: radial-gradient(40rem circle at 50% 60%, #170d2e, #000 70%); animation: lift .8s var(--ease-reveal) 2.4s both; }
+  .intro-mark { display: grid; justify-items: center; gap: 2.5rem; width: min(80vw, 32rem); }
+  .intro-line { display: block; height: 1px; width: var(--spacing-mark); background: #fff; }
+  [data-intro] .intro-line-top { animation: part-up 1.2s var(--ease-reveal) both; }
+  [data-intro] .intro-line-bottom { animation: part-down 1.2s var(--ease-reveal) both; }
+  [data-intro] .intro-word { animation: word 1.3s var(--ease-reveal) .35s both; }
+  /* The homepage waits behind the introduction. */
+  [data-intro] .aperture, [data-intro] .rule-top, [data-intro] .rule-bottom, [data-intro] .settle { animation-delay: 2.6s; }
+  [data-intro] .line-rise { animation-delay: calc(2.8s + var(--i) * .18s); }
+}
+
+/* Scroll reveals, only where the browser supports them. Content is visible everywhere else. */
+@supports (animation-timeline: view()) {
+  .reveal { animation: rise-in linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+  .reveal-img { animation: unmask linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+}
+
+@keyframes open { from { clip-path: inset(50% 0); } to { clip-path: inset(0 0); } }
+@keyframes top { from { top: 50%; } to { top: -1rem; } }
+@keyframes bottom { from { bottom: 50%; } to { bottom: -1rem; } }
+@keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
+@keyframes settle { from { transform: scale(1.08); } to { transform: none; } }
+@keyframes rise-in { from { opacity: 0; translate: 0 2rem; } to { opacity: 1; translate: 0 0; } }
+@keyframes unmask { from { clip-path: inset(14% 0 0 0); } to { clip-path: inset(0); } }
+@keyframes part-up { from { translate: 0 3.5rem; } to { translate: 0 0; } }
+@keyframes part-down { from { translate: 0 -3.5rem; } to { translate: 0 0; } }
+@keyframes word { from { opacity: 0; clip-path: inset(50% 0); } to { opacity: 1; clip-path: inset(0); } }
+@keyframes lift { from { clip-path: inset(0); } to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

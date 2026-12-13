@@ -1,0 +1,86 @@
+/* Motion and depth layer. Visual only: delete this import to return to the plain site. */
+
+.strands { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.6s ease; }
+.strands.strands-on { opacity: 1; }
+
+/* Buttons, links, navigation */
+.btn { transition: background-color var(--duration-quick), color var(--duration-quick), border-color var(--duration-quick), translate .25s ease-out, scale .15s ease-out, box-shadow var(--duration-quick); }
+.btn:hover { box-shadow: 0 0 2rem -.4rem color-mix(in srgb, var(--color-violet) 70%, transparent); }
+.btn:active { scale: .97; }
+.navlink:hover::before, .navlink:hover::after, .navlink[aria-current="page"]::before, .navlink[aria-current="page"]::after { box-shadow: 0 0 .7rem var(--color-violet); }
+
+/* Tilt and light */
+[data-tilt] { transition: transform .35s ease-out, border-color var(--duration-quick), background-color var(--duration-quick), box-shadow .4s ease; }
+[data-spot] { position: relative; }
+[data-spot]::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .35s ease; background: radial-gradient(16rem circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--color-violet) 26%, transparent), transparent 70%); }
+.art:hover { box-shadow: 0 1.5rem 4rem -1.5rem color-mix(in srgb, var(--color-violet) 55%, transparent); }
+@media (hover: hover) { [data-spot]:hover::after { opacity: 1; } }
+
+/* Page change: a thin line of light crosses the top. */
+.page-sweep::before { content: ""; position: fixed; z-index: 55; top: 0; left: 0; height: 2px; width: 100%; pointer-events: none; background: linear-gradient(90deg, transparent, var(--color-violet), var(--color-red), transparent); animation: sweep .9s var(--ease-reveal) both; }
+
+/* Hero photograph: one pass of light after it opens. */
+.aperture::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(105deg, transparent 35%, #a98bff55 48%, #ffffff22 52%, transparent 65%); animation: light 2.2s ease-out 1.5s both; }
+
+/* Intro: the unchanged wordmark arrives out of depth. */
+.intro-mark { perspective: 800px; }
+[data-intro] .intro-word { animation: word 1.3s var(--ease-reveal) .35s both, depth-in 2.2s cubic-bezier(.2,.7,.2,1) .2s both; }
+[data-intro] header { visibility: hidden; }
+[data-intro] .aperture::after { animation-delay: 3.6s; }
+
+.waves { display: block; width: 100%; height: 6rem; margin-top: 3rem; fill: none; }
+.waves path { stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+
+/* Scroll-driven depth. Browsers without support just show everything in place. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .drift { animation: drift linear both; animation-timeline: view(); animation-range: cover; }
+    .drift-deep { animation: drift-deep linear both; animation-timeline: view(); animation-range: cover; }
+    .stagger > * { animation: enter linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    .stagger > :nth-child(2) { animation-range: entry 10% entry 80%; }
+    .stagger > :nth-child(3) { animation-range: entry 20% entry 90%; }
+    .stagger > :nth-child(n+4) { animation-range: entry 30% entry 100%; }
+    .brand-rise { animation: brand-rise linear both; animation-timeline: view(); animation-range: entry 0% cover 38%; transform-origin: 50% 100%; }
+    /* A wave path has pathLength 1, so one dash is the whole line. */
+    .waves path { stroke-dasharray: 1; animation: draw linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
+    @media (min-width: 64rem) {
+      .hero-exit { animation: hero-exit linear both; animation-timeline: scroll(); animation-range: 10svh 95svh; }
+    }
+  }
+}
+
+@keyframes sweep { from { transform: translateX(-100%); opacity: 1; } 80% { opacity: 1; } to { transform: translateX(100%); opacity: 0; } }
+@keyframes light { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@keyframes depth-in { from { transform: translateZ(-260px) rotateX(38deg); } to { transform: none; } }
+@keyframes drift { from { translate: 0 2rem; } to { translate: 0 -2rem; } }
+@keyframes drift-deep { from { translate: 0 4.5rem; } to { translate: 0 -3rem; } }
+@keyframes enter { from { opacity: 0; translate: 0 3rem; } to { opacity: 1; translate: 0 0; } }
+@keyframes brand-rise { from { opacity: .2; transform: perspective(700px) rotateX(55deg); } to { opacity: 1; transform: none; } }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes hero-exit { from { translate: 0 0; opacity: 1; } to { translate: 0 -5rem; opacity: .15; } }
+
+/* Vinyl: sleeve in front, record sliding out to the right. */
+.vinyl { position: relative; width: 100%; aspect-ratio: 100 / 76; }
+.vinyl-sleeve { position: absolute; inset: 0 auto 0 0; width: 76%; overflow: hidden; border: 1px solid var(--color-line); background: var(--color-violet-deep); box-shadow: 1rem 0 2.5rem -.5rem #000; }
+.vinyl-disc { position: absolute; top: 2%; left: 18%; width: 72.96%; aspect-ratio: 1; border-radius: 50%; cursor: grab; touch-action: pan-y; transition: left .7s var(--ease-reveal); }
+.vinyl:hover .vinyl-disc, .vinyl[data-spinning="true"] .vinyl-disc { left: 27%; }
+.vinyl-disc:active { cursor: grabbing; }
+.vinyl-spin { position: absolute; inset: 0; border-radius: 50%; border: 1px solid #ffffff30;
+  background: repeating-radial-gradient(circle, #0c0c0e 0 2px, #1c1a22 3px, #0c0c0e 4px);
+  animation: spin 1.8s linear infinite; animation-play-state: paused; }
+.vinyl[data-spinning="true"] .vinyl-spin { animation-play-state: running; }
+.vinyl-sheen { position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background: conic-gradient(from 20deg, transparent 0 8%, #a98bff38 14%, transparent 22% 56%, #ff4a5c26 63%, transparent 72%); }
+.vinyl-label { position: absolute; inset: 31%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; overflow: hidden; border-radius: 50%; background: var(--color-violet-deep); border: 1px solid var(--color-violet); }
+.vinyl-label span { width: 2rem; height: 1px; background: #fff; }
+.vinyl-label em { font-family: var(--font-serif); font-size: .85rem; }
+.vinyl-label::after { content: ""; position: absolute; left: 50%; top: 50%; width: .6rem; height: .6rem; translate: -50% -50%; border-radius: 50%; background: #000; }
+@keyframes spin { to { rotate: 360deg; } }
+
+/* Press kit printed or saved as PDF */
+@media print {
+  html, body, .bg-violet-deep { background: #fff !important; color: #000 !important; }
+  header, footer, .no-print, .strands { display: none !important; }
+  .text-mute, .text-violet { color: #333 !important; }
+  *, *::before, *::after { animation: none !important; }
+}

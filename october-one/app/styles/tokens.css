@@ -1,0 +1,39 @@
+/* October One design tokens. Change the look here. */
+@theme {
+  /* Colour */
+  --color-ink: #000000;
+  --color-paper: #ffffff;
+  --color-mute: #b0aaba;
+  --color-violet: #a98bff;
+  --color-violet-deep: #170d2e;
+  --color-red: #ff4a5c;
+
+  /* Borders */
+  --color-line: #a98bff40;        /* section dividers */
+  --color-line-soft: #ffffff26;   /* list rows, header */
+  --color-line-strong: #ffffff4d; /* buttons, form fields */
+
+  /* Typography */
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --text-display: clamp(3.5rem, 11vw, 9rem);
+  --text-hero: clamp(2.75rem, 5.6vw, 5.25rem);
+  --text-feature: clamp(3rem, 6.5vw, 5.5rem);
+
+  /* Spacing and widths */
+  --spacing-header: 5rem;
+  --spacing-section: clamp(6rem, 10vw, 9rem);
+  --spacing-mark: 6rem;           /* length of the logo's two lines */
+  --container-page: 76rem;
+
+  /* Responsive breakpoints */
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;         /* full navigation from here; also used in Navbar.tsx */
+  --breakpoint-xl: 80rem;
+
+  /* Motion */
+  --duration-quick: .25s;
+  --duration-reveal: 1.5s;
+  --ease-reveal: cubic-bezier(.75, 0, .15, 1);
+}

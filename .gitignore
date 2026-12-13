@@ -1,0 +1,4 @@
+# Only the website is committed. Setup scripts and backups stay on this computer.
+/*
+!/.gitignore
+!/october-one/
