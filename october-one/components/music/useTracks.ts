@@ -27,6 +27,6 @@ export function useTracks(): Track[] {
       };
     }),
     // Announced only: no player or store links until it is confirmed as released.
-    { slug: "ironic-joke", title: upcoming.title, meta: t("announced"), description: about("ironic-joke", upcoming.description[locale]), art: has(upcoming.artwork) || null, embed: "", preview: "", links: [{ label: u("follow"), url: links.linktree }] },
+    { slug: "ironic-joke", title: upcoming.title, meta: t("announced"), description: about("ironic-joke", upcoming.description[locale]), art: has(upcoming.artwork) || null, embed: "", preview: "", links: [{ label: u("listen"), url: links.linktree }] },
   ];
 }

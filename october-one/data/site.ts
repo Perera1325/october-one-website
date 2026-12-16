@@ -15,7 +15,7 @@ export const site = {
     en: "Anna and Paolo are an independent music duo from Italy, creating original music for listeners anywhere.",
     it: "Anna e Paolo sono un duo musicale indipendente italiano, che crea musica originale per chi ascolta ovunque nel mondo.",
   },
-  email: "", // public booking and press address
+  email: "october.one.social@gmail.com", // public booking and press address, given by Paolo and Anna
   credit: "Vinod Perera", // website designer and developer
 };
 

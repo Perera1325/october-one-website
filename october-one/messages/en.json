@@ -61,15 +61,16 @@
   },
   "hero": {
     "headline": "Two souls. One sound. No boundaries.",
-    "announced": "Announced:",
+    "announced": "Out now:",
     "support": "Two different worlds, one shared passion. Turning emotions into music that connects beyond borders.",
     "story": "Discover Our Story",
     "discover": "Discover the Music"
   },
   "upcoming": {
-    "status": "A new single, announced. Release details to follow.",
+    "status": "Out now.",
     "out": "Out {date}",
     "follow": "Follow for updates",
+    "listen": "Listen now",
     "share": "Share",
     "copied": "Link copied",
     "copy": "Copy this link: {url}",
@@ -227,7 +228,7 @@
   "contact": {
     "title": "Contact",
     "intro": "For booking, collaborations, event invitations and everything else.",
-    "unavailable": "This form is not connected yet, so messages cannot be sent from here. Please reach us through Linktree.",
+    "unavailable": "This form is not connected yet, so messages cannot be sent from here. Please write to us by email or reach us through Linktree.",
     "linktree": "Open Linktree",
     "name": "Your name",
     "email": "Your email",
@@ -268,8 +269,8 @@
   "player": {
     "title": "Listen closely",
     "choose": "Choose a song",
-    "announced": "Announced. Not released yet.",
-    "notYet": "Listening links will appear here when the song is released.",
+    "announced": "Out now.",
+    "notYet": "Use the links below to listen.",
     "play": "Play {title}",
     "pause": "Pause {title}",
     "progress": "Playback position",

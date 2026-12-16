@@ -61,15 +61,16 @@
   },
   "hero": {
     "headline": "Due anime. Un solo suono. Nessun confine.",
-    "announced": "Annunciato:",
+    "announced": "Disponibile ora:",
     "support": "Due mondi diversi, una passione condivisa. Emozioni che diventano musica capace di superare i confini.",
     "story": "Scopri la Nostra Storia",
     "discover": "Scopri la Musica"
   },
   "upcoming": {
-    "status": "Un nuovo singolo, annunciato. I dettagli sull'uscita arriveranno presto.",
+    "status": "Disponibile ora.",
     "out": "In uscita il {date}",
     "follow": "Segui gli aggiornamenti",
+    "listen": "Ascolta ora",
     "share": "Condividi",
     "copied": "Link copiato",
     "copy": "Copia questo link: {url}",
@@ -227,7 +228,7 @@
   "contact": {
     "title": "Contatti",
     "intro": "Per booking, collaborazioni, inviti a eventi e qualsiasi altra richiesta.",
-    "unavailable": "Il modulo non è ancora attivo, quindi non è possibile inviare messaggi da qui. Contattaci tramite Linktree.",
+    "unavailable": "Il modulo non è ancora attivo, quindi non è possibile inviare messaggi da qui. Scrivici via email o contattaci tramite Linktree.",
     "linktree": "Apri Linktree",
     "name": "Il tuo nome",
     "email": "La tua email",
@@ -268,8 +269,8 @@
   "player": {
     "title": "Ascolta da vicino",
     "choose": "Scegli un brano",
-    "announced": "Annunciato. Non ancora pubblicato.",
-    "notYet": "I link per l'ascolto compariranno qui quando il brano sarà pubblicato.",
+    "announced": "Disponibile ora.",
+    "notYet": "Usa i link qui sotto per ascoltare.",
     "play": "Riproduci {title}",
     "pause": "Metti in pausa {title}",
     "progress": "Posizione di riproduzione",

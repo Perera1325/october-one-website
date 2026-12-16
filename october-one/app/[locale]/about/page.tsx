@@ -81,15 +81,15 @@ export default function Page({ params }: { params: Promise<{ locale: string }> }
             <p className="mx-auto mt-4 max-w-2xl">{process.together[locale]}</p>
           </div>
           <figure className="mt-20 text-center">
-            <blockquote className="heading mx-auto max-w-4xl text-[clamp(2rem,4.2vw,3.5rem)] leading-tight">{process.philosophy[locale]}</blockquote>
+            <blockquote className="heading mx-auto max-w-4xl text-[clamp(2rem,4.2vw,3.5rem)] leading-tight">{locale === "it" ? "«" : "“"}{process.philosophy[locale]}{locale === "it" ? "»" : "”"}</blockquote>
           </figure>
         </div>
       </section>
 
       <section aria-labelledby="sound" className="wrap py-section text-center">
         <h2 id="sound" className="text-lg text-violet">{t("sound")}</h2>
-        <ul className="mt-8 flex flex-col items-center gap-2 md:flex-row md:justify-center md:gap-14">
-          {sound.genres.map((g) => <li key={g.en} className="title text-[clamp(3.5rem,8vw,7rem)]">{g[locale]}</li>)}
+        <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-1">
+          {sound.genres.map((g) => <li key={g.en} className="font-serif text-2xl italic text-mute md:text-3xl">{g[locale]}</li>)}
         </ul>
         <p className="mx-auto mt-8 max-w-lg text-lg">{sound.intro[locale]}</p>
         <h3 className="mt-14 text-mute">{t("themes")}</h3>

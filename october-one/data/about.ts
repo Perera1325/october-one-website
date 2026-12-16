@@ -36,10 +36,6 @@ export const story: Paragraph[] = [
     it: "All'inizio si sono dedicati soprattutto ai live. Col tempo Paolo ha fatto conoscere ad Anna il suo lavoro di produzione e alcuni brani realizzati in passato: da lì è nata la voglia di creare qualcosa di loro, unendo la voce di lei e la creatività di lui.",
   },
   {
-    en: "No More Shadows, their first single, became the first major outcome of that collaboration.",
-    it: "No More Shadows, il loro primo singolo, è il primo grande frutto di questa collaborazione.",
-  },
-  {
     needs: "relationship",
     en: "Their relationship also grew beyond music and became romantic. Shared experiences, emotions and points of view are now part of October One.",
     it: "Il loro legame è andato oltre la musica, diventando anche una relazione sentimentale. Esperienze, emozioni e sensibilità condivise oggi fanno parte di October One.",

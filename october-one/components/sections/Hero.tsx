@@ -38,7 +38,7 @@ export function Hero() {
           </div>
           <p className="mt-10 border-t border-line pt-5">
             <span className="mr-2.5 inline-block size-2 rounded-full bg-red align-middle" aria-hidden />
-            {t("announced")} <a href="#ironic-joke" className="text-link font-serif text-xl italic">{upcoming.title}</a>
+            {t("announced")} <Link href={{ pathname: "/music/[slug]", params: { slug: "ironic-joke" } }} className="text-link font-serif text-xl italic">{upcoming.title}</Link>
           </p>
         </div>
       </div>
